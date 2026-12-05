@@ -5,10 +5,7 @@
 ################################################################################
 
 OPENVOICECOMMAND_VERSION = v0.2.0
-# Private until it is released: Buildroot's git needs GitHub access to
-# fetch it (or OPENVOICECOMMAND_OVERRIDE_SRCDIR in local.mk). When it is
-# made public it becomes OpenX6100/OpenVoiceCommand.
-OPENVOICECOMMAND_SITE = https://github.com/OpenX6100/OpenVoiceCommand_dev
+OPENVOICECOMMAND_SITE = https://github.com/OpenX6100/OpenVoiceCommand
 OPENVOICECOMMAND_SITE_METHOD = git
 OPENVOICECOMMAND_LICENSE = GPL-3.0+ (ovcd), Apache-2.0 (Vosk and its model), \
 	LGPL-2.1+ (glibc), GPL-3.0 with GCC Runtime Library Exception (GCC runtime)

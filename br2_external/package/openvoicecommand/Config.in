@@ -1,0 +1,11 @@
+config BR2_PACKAGE_OPENVOICECOMMAND
+	bool "openvoicecommand"
+	depends on BR2_arm
+	help
+	  OpenVoiceCommand: spoken commands for the X6100 GUI. Installs
+	  ovcd (the recogniser and the commands, GPL-3.0-or-later), Vosk,
+	  the small English model and the glibc they run with to
+	  /usr/share/openvoicecommand (about 58 MB). The GUI starts it
+	  when the command key is first pressed.
+
+	  https://github.com/OpenX6100/OpenVoiceCommand
